@@ -25,11 +25,11 @@ pip install -r requirements.txt
 - فایل `.env` را با این محتوا ایجاد کنید:
 ```
 OPENAI_API_KEY=your_openai_api_key
-DB_USER=arsa
-DB_PASSWORD=arsakalhor
+DB_USER=
+DB_PASSWORD=
 DB_HOST=db
 DB_PORT=5432
-DB_NAME=mydb_utf8
+DB_NAME=
 ```
 
 4. جداول را ایجاد کنید:
