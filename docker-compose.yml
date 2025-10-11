@@ -27,15 +27,18 @@ services:
       - db
 
   frontend:
-    build: ./my-next-app
-    container_name: vexta-frontend
-    restart: unless-stopped
-    ports:
-      - "3000:3000"
-    environment:
-      - NODE_ENV=production
-    depends_on:
-      - backend
+  build:
+    context: ./my-next-app
+    dockerfile: Dockerfile
+  container_name: vexta-frontend
+  restart: unless-stopped
+  ports:
+    - "3000:3000"
+  environment:
+    - NODE_ENV=production
+  depends_on:
+    - backend
+
 
 volumes:
   pgdata:

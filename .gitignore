@@ -22,3 +22,12 @@ node_modules/
 *.pid
 *.log
 .DS_Store
+
+
+# Ignore frontend build and dependencies
+my-next-app/node_modules
+my-next-app/.next
+my-next-app/out
+my-next-app/.env
+
+project_light.zip
