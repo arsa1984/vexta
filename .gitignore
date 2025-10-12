@@ -31,3 +31,7 @@ my-next-app/out
 my-next-app/.env
 
 project_light.zip
+
+
+# Ignore uploaded/static files
+static/
